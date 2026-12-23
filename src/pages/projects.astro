@@ -18,6 +18,9 @@ projects.sort((a, b) => a.data.order - b.data.order);
       return (
         <li>
           <div class="project-title">{project.data.title}</div>
+          <div class="post-meta">
+            {new Date(project.data.year, project.data.month - 1).toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}
+          </div>
           {project.body && (
             <div style="margin-top: 0.4rem; font-size: 0.95rem; color: var(--muted);"><Content /></div>
           )}
