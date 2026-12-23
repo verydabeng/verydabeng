@@ -1,0 +1,12 @@
+{
+  "name": "verydabeng",
+  "compatibility_date": "2026-12-07",
+  "compatibility_flags": ["global_fetch_strictly_public"],
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS"
+  }
+}
